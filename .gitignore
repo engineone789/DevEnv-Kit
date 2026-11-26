@@ -1,0 +1,7 @@
+/environment/jdk/java/jdk-8u202-linux-x64.tar.gz
+/.idea/
+.DS_Store
+/software/nginx/log/
+/software/tdengine/.root-password
+/software/tdengine/data/
+/software/tdengine/log/
